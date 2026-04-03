@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "ImmunoLogic": {
+      "command": "/Users/giulia/.local/bin/uv",
+      "args": [
+        "--directory",
+        "/Users/giulia/Desktop/mcp_ImmunoLogic",
+        "run",
+        "server.py"
+      ]
+    }
+  },  
+  "preferences": {
+    "coworkWebSearchEnabled": true,
+    "coworkScheduledTasksEnabled": false,
+    "ccdScheduledTasksEnabled": false,
+    "sidebarMode": "chat"
+  }
+}
